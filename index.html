@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@heroicons/react"></script>
+    <title>Spotify</title>
+  </head>
+  <body class="bg-slate-950 text-white overflow-hidden">
+    <nav class="relative">
+      <ul class="flex text-xs fixed top-0 left-0 right-0 bg-slate-950 pb-2">
+        <li class="mt-4"><a href="">icon</a></li>
+
+        <div class="flex ml-96">
+          <li class="mt-4 mr-10">
+            <a href="">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"
+                />
+              </svg>
+            </a>
+          </li>
+          <div class="flex">
+            <li class="mt-4">
+              <a href="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="mt-4">What do you want to play?</li>
+          </div>
+        </div>
+
+        <div class="flex ml-auto">
+          <li
+            class="mt-4 mr-5 border rounded-lg px-1 bg-white text-black font-bold pt-0.5"
+          >
+            <a href="">Explore Premium</a>
+          </li>
+          <li class="mt-4 mr-7"><a href="">Install app</a></li>
+          <li class="mt-4 mr-7">
+            <a href="">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0"
+                />
+              </svg>
+            </a>
+          </li>
+          <li
+            class="text-black mt-4 mr-2 text-center h-6 w-6 rounded-full bg-amber-900 text-white text-sm flex items-center justify-center"
+          >
+            <a href="">A</a>
+          </li>
+        </div>
+      </ul>
+    </nav>
+
+    <section class="grid grid-cols-12 mt-12">
+      <div class="flex flex-col col-span-3 mr-3 overflow-y-auto h-max-screen">
+        <div class="bg-zinc-800 ml-2">
+          <ul class="flex mt-4">
+            <li class="mr-40"><a href="">Your Library</a></li>
+            <li class=""><a href="">+</a></li>
+            <li class="ml-3">
+              <a href=""></a>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
+                />
+              </svg>
+            </li>
+          </ul>
+          <ul class="flex justify-start mt-4">
+            <li class="rounded-lg mr-2 bg-zinc-600"><a href="">PLaylist</a></li>
+            <li class="bg-zinc-600 rounded-lg"><a href="">Artists</a></li>
+          </ul>
+        </div>
+        <div>
+          <ul class="bg-zinc-800">
+            <div class="flex">
+              <li
+                class="text-black mt-4 mr-3 h-11 w-11 rounded bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">Eminem</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="text-black mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">Bruno Mars</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="text-black mt-4 mr-3 h-11 w-11 rounded bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">50 cent</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">TYLOR SWIFT</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">NF</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">EDEN</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">Jhon Legend</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">The Weekend</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">Josh Tuner</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">2 pac</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">Rihanna</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">Sia</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">TYLOR SWIFT</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded-full bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">TYLOR SWIFT</a></li>
+            </div>
+            <div class="flex">
+              <li
+                class="mt-4 mr-3 h-11 w-11 rounded bg-amber-900 items-center justify-center"
+              >
+                <a href=""></a>
+              </li>
+              <li class="my-auto"><a href="">TYLOR SWIFT</a></li>
+            </div>
+          </ul>
+        </div>
+      </div>
+      <div class="col-span-6 mr-3 overflow-y-auto h-max-screen">
+        <div class="rounded-lg pt-60 pl-3 pb-10 bg-sky-900">
+          <p>* Verified Artists</p>
+          <h1 class="font-bold text-6xl mb-3 mt-3">The Weekend</h1>
+          <p>116,117,465 monthly listners</p>
+        </div>
+        <div>
+          <ul class="flex mt-6">
+            <li class="h-11 w-11 rounded-full bg-green-500 mr-8">
+              <a href=""></a>
+            </li>
+            <button
+              class="mr-5 my-auto rounded-full border-neutral-600 border px-3"
+            >
+              <a href="">Following</a>
+            </button>
+            <li class="mt-2">
+              <a href="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM12.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM18.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="mt-5 text-xl">
+          <p>Popular</p>
+        </div>
+        <div>
+          <ul class="flex mt-4 ml-5">
+            <li class="mr-4">1</li>
+            <li
+              class="mr-2 h-8 w-8 rounded bg-amber-900 items-center justify-center"
+            ></li>
+            <li class="mr-32">Timeless(with Playboi Cart)</li>
+            <li>368,807,6133</li>
+            <li class="ml-20">4:16</li>
+          </ul>
+          <ul class="flex mt-4 ml-5">
+            <li class="mr-4">2</li>
+            <li
+              class="mr-2 h-8 w-8 rounded bg-amber-900 items-center justify-center"
+            ></li>
+            <li class="mr-32">Timeless(with Playboi Cart)</li>
+            <li>368,807,6133</li>
+            <li class="ml-20">4:16</li>
+          </ul>
+          <ul class="flex mt-4 ml-5">
+            <li class="mr-4">3</li>
+            <li
+              class="mr-2 h-8 w-8 rounded bg-amber-900 items-center justify-center"
+            ></li>
+            <li class="mr-32">Timeless(with Playboi Cart)</li>
+            <li>368,807,6133</li>
+            <li class="ml-20">4:16</li>
+          </ul>
+          <ul class="flex mt-4 ml-5">
+            <li class="mr-4">4</li>
+            <li
+              class="mr-2 h-8 w-8 rounded bg-amber-900 items-center justify-center"
+            ></li>
+            <li class="mr-32">Timeless(with Playboi Cart)</li>
+            <li>368,807,6133</li>
+            <li class="ml-20">4:16</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-span-3 mr-2 overflow-y-auto h-max-screen">
+        <div class="bg-orange-900 rounded-lg">
+          <ul class="flex ml-3 pt-2">
+            <li class="font-bold mr-32">The Weekend</li>
+            <li class="mr-2 mt-1">
+              <a href="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM12.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM18.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6 18 18 6M6 6l12 12"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+          <ul class="flex mt-64 ml-2">
+            <li class="mr-52">Starboy</li>
+            <li class="mb-4 mr-3">
+              <a href="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <ul class="flex">
+        <li><a href="">Starboy</a></li>
+        <li><a href="">paly</a></li>
+        <li></li>
+      </ul>
+    </footer>
+  </body>
+</html>
